@@ -603,3 +603,7 @@
   .ledger-table tbody tr.ledger-table-positive:hover td.ledger-table-actions{background:color-mix(in srgb,var(--bs-success) 28%,var(--bs-body-bg))!important;background-color:color-mix(in srgb,var(--bs-success) 28%,var(--bs-body-bg))!important}
   .ledger-table tbody tr.ledger-table-below-minimum:hover td.ledger-table-actions{background:color-mix(in srgb,var(--bs-danger) 16%,var(--bs-body-bg))!important;background-color:color-mix(in srgb,var(--bs-danger) 16%,var(--bs-body-bg))!important}
 }
+
+@media(min-width:761px){
+  .ledger-table tbody tr:not(.ledger-table-positive):not(.ledger-table-below-minimum) td.ledger-table-actions{background:var(--bs-tertiary-bg)!important;background-color:var(--bs-tertiary-bg)!important;opacity:1}
+}
