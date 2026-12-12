@@ -585,3 +585,7 @@
   .ledger-table tbody tr.ledger-table-positive:hover td.ledger-table-actions{background:color-mix(in srgb,var(--bs-success) 28%,var(--bs-tertiary-bg))}
   .ledger-table tbody tr.ledger-table-below-minimum:hover td.ledger-table-actions{background:var(--bs-danger-bg-subtle)}
 }
+
+@media(min-width:761px){
+  .ledger-table-wrap>.table-responsive{overflow:visible}
+}
