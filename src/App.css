@@ -589,3 +589,7 @@
 @media(min-width:761px){
   .ledger-table-wrap>.table-responsive{overflow:visible}
 }
+
+@media(min-width:761px){
+  .ledger-table .ledger-table-actions-heading,.ledger-table .ledger-table-actions{order:11}
+}
