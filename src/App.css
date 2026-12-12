@@ -607,3 +607,17 @@
 @media(min-width:761px){
   .ledger-table tbody tr:not(.ledger-table-positive):not(.ledger-table-below-minimum) td.ledger-table-actions{background:var(--bs-tertiary-bg)!important;background-color:var(--bs-tertiary-bg)!important;opacity:1}
 }
+
+@media(min-width:761px){
+  .ledger-table th:nth-child(1),.ledger-table td:nth-child(1){order:1}
+  .ledger-table th:nth-child(2),.ledger-table td:nth-child(2){order:2}
+  .ledger-table th:nth-child(8),.ledger-table td:nth-child(8){order:3}
+  .ledger-table th:nth-child(9),.ledger-table td:nth-child(9){order:4}
+  .ledger-table th:nth-child(10),.ledger-table td:nth-child(10){order:5}
+  .ledger-table th:nth-child(3),.ledger-table td:nth-child(3){order:6}
+  .ledger-table th:nth-child(4),.ledger-table td:nth-child(4){order:7}
+  .ledger-table th:nth-child(5),.ledger-table td:nth-child(5){order:8}
+  .ledger-table th:nth-child(6),.ledger-table td:nth-child(6){order:9}
+  .ledger-table th:nth-child(7),.ledger-table td:nth-child(7){order:10}
+  .ledger-table th:nth-child(11),.ledger-table td:nth-child(11){order:11}
+}
