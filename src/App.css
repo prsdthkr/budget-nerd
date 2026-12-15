@@ -621,3 +621,12 @@
   .ledger-table th:nth-child(7),.ledger-table td:nth-child(7){order:10}
   .ledger-table th:nth-child(11),.ledger-table td:nth-child(11){order:11}
 }
+
+.single-date-picker-controls{display:flex;align-items:center;gap:.35rem;flex-wrap:nowrap;width:100%;min-width:0}
+.single-date-picker-controls .react-datepicker-wrapper{flex:1 1 auto;min-width:70px;width:auto!important}
+.single-date-picker-controls .react-datepicker__input-container{display:block;width:100%}
+.single-date-picker-controls .form-control{min-width:0;width:100%}
+.single-date-picker-controls .single-date-picker-nav,.single-date-picker-controls .single-date-picker-today{flex:0 0 auto;white-space:nowrap}
+.single-date-picker-controls .single-date-picker-nav{min-width:34px;padding-inline:.45rem}
+.single-date-picker-controls .single-date-picker-today{padding-inline:.55rem}
+@media(max-width:560px){.single-date-picker-controls{gap:.2rem}.single-date-picker-controls .single-date-picker-nav{min-width:30px;padding-inline:.35rem}.single-date-picker-controls .single-date-picker-today{padding-inline:.45rem;font-size:.85rem}}
