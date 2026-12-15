@@ -1578,6 +1578,7 @@ function parseMonth(value) { return value ? new Date(value + '-01T00:00:00') : n
 function formatIsoDate(value) { return value ? value.getFullYear() + '-' + String(value.getMonth() + 1).padStart(2, '0') + '-' + String(value.getDate()).padStart(2, '0') : '' }
 
 function SingleDatePicker({ value, onChange, onChangeRaw, customInput, ...props }) {
+  const hasDate = Boolean(parseDate(value))
   const shiftDate = (offset) => {
     const current = parseDate(value)
     if (!current) return
@@ -1585,10 +1586,10 @@ function SingleDatePicker({ value, onChange, onChangeRaw, customInput, ...props 
     onChange(formatIsoDate(current))
   }
   return <div className="single-date-picker-controls">
-    <Button type="button" size="sm" variant="outline-secondary" className="single-date-picker-nav" onClick={() => shiftDate(-1)} disabled={!value} title="Previous day" aria-label="Previous day">‹</Button>
+    <Button type="button" size="sm" variant="outline-secondary" className="single-date-picker-nav" onClick={() => shiftDate(-1)} disabled={!hasDate} title="Previous day" aria-label="Previous day">‹</Button>
     <DatePicker {...props} selected={parseDate(value)} onChange={(date) => onChange(formatIsoDate(date))} onChangeRaw={onChangeRaw} customInput={customInput || <Form.Control readOnly />} />
-    <Button type="button" size="sm" variant="outline-secondary" className="single-date-picker-today" onClick={() => onChange(formatIsoDate(new Date()))}>Today</Button>
-    <Button type="button" size="sm" variant="outline-secondary" className="single-date-picker-nav" onClick={() => shiftDate(1)} disabled={!value} title="Next day" aria-label="Next day">›</Button>
+    <Button type="button" size="sm" variant="outline-secondary" className="single-date-picker-today" onClick={() => onChange(formatIsoDate(new Date()))} title="Set date to today">Today</Button>
+    <Button type="button" size="sm" variant="outline-secondary" className="single-date-picker-nav" onClick={() => shiftDate(1)} disabled={!hasDate} title="Next day" aria-label="Next day">›</Button>
   </div>
 }
 function formatIsoMonth(value) { return value ? value.getFullYear() + '-' + String(value.getMonth() + 1).padStart(2, '0') : '' }
