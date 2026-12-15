@@ -630,3 +630,7 @@
 .single-date-picker-controls .single-date-picker-nav{min-width:34px;padding-inline:.45rem}
 .single-date-picker-controls .single-date-picker-today{padding-inline:.55rem}
 @media(max-width:560px){.single-date-picker-controls{gap:.2rem}.single-date-picker-controls .single-date-picker-nav{min-width:30px;padding-inline:.35rem}.single-date-picker-controls .single-date-picker-today{padding-inline:.45rem;font-size:.85rem}}
+
+@media(max-width:760px){
+  .ledger-form-two-col>.form-group:has(.single-date-picker-controls),.transaction-two-column>div:has(.single-date-picker-controls),.transaction-edit-two-column>.form-group:has(.single-date-picker-controls),.todo-row-editing .todo-date:has(.single-date-picker-controls),.cashback-assignment-row>.single-date-picker-controls{grid-column:1/-1!important;grid-row:auto!important;width:100%;min-width:0}
+}
