@@ -638,3 +638,6 @@
 @media(max-width:760px){
   .ledger-form-two-col .ledger-single-date-field{grid-column:1/-1!important;grid-row:auto!important;width:100%;min-width:0}
 }
+
+.transaction-edit-date-row{grid-template-columns:minmax(0,1fr)}
+.transaction-edit-date-row .transaction-single-date-field{grid-column:1/-1;width:100%;min-width:0}
