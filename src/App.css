@@ -634,3 +634,7 @@
 @media(max-width:760px){
   .ledger-form-two-col>.form-group:has(.single-date-picker-controls),.transaction-two-column>div:has(.single-date-picker-controls),.transaction-edit-two-column>.form-group:has(.single-date-picker-controls),.todo-row-editing .todo-date:has(.single-date-picker-controls),.cashback-assignment-row>.single-date-picker-controls{grid-column:1/-1!important;grid-row:auto!important;width:100%;min-width:0}
 }
+
+@media(max-width:760px){
+  .ledger-form-two-col .ledger-single-date-field{grid-column:1/-1!important;grid-row:auto!important;width:100%;min-width:0}
+}
