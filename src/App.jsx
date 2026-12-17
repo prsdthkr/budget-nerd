@@ -909,7 +909,6 @@ function ToDoView({ ledger, accounts, transactions = [], cards = [], month, setM
   const [editingForm, setEditingForm] = useState(null)
   const [savingId, setSavingId] = useState(null)
   const accountNames = new Map(accounts.map((account) => [account.id, account.name]))
-  const cardNames = new Map(cards.map((card) => [card.id, card.name]))
   const accountMap = new Map(accounts.map((account) => [account.id, account]))
   const cardNames = new Map(cards.map((card) => [card.id, card.name]))
   const today = formatIsoDate(new Date())
@@ -1203,6 +1202,7 @@ function CashflowView({ month, setMonth, transactions, ledger, accounts, cards, 
   const [selectedCategory, setSelectedCategory] = useState(null)
   const [selectedAverageCategory, setSelectedAverageCategory] = useState(null)
   const accountNames = new Map(accounts.map((account) => [account.id, account.name]))
+  const cardNames = new Map(cards.map((card) => [card.id, card.name]))
   const linksByKey = new Map()
   const sankeyCategoryTotals = new Map()
   const addLink = (source, target, value) => { if (!value) return; const key = source + '::' + target; linksByKey.set(key, (linksByKey.get(key) || 0) + Math.abs(Number(value))) }
