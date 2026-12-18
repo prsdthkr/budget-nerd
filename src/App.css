@@ -647,3 +647,7 @@
 }
 
 .card-last-four{font-size:.82em;font-weight:650;opacity:.82;white-space:nowrap}
+
+@media(min-width:761px){
+  .ledger-table th.ledger-table-actions-heading,.ledger-table td.ledger-table-actions{width:320px!important;min-width:320px!important;flex:0 0 320px!important}
+}
