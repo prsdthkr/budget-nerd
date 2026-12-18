@@ -645,3 +645,5 @@
 @media(min-width:761px){
   .cashflow-category-modal-dialog{width:calc(100vw - 3rem);max-width:1000px}
 }
+
+.card-last-four{font-size:.82em;font-weight:650;opacity:.82;white-space:nowrap}
