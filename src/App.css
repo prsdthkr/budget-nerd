@@ -655,3 +655,5 @@
 .cashflow-average-actions{display:flex;justify-content:flex-end;margin-bottom:.75rem}
 
 .cashflow-category-average-button{position:relative;z-index:1;pointer-events:auto;cursor:pointer}
+
+.cashflow-category-average-button.btn{position:relative;z-index:10;display:inline-block;pointer-events:auto;cursor:pointer;padding:0!important;border:0!important;background:transparent!important}
