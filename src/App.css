@@ -680,3 +680,9 @@
   .sidebar:hover .nav-signout,.sidebar:focus-within .nav-signout{font-size:.95rem}
   .sidebar:hover .nav-signout::before,.sidebar:focus-within .nav-signout::before{font-size:1rem}
 }
+
+@media(min-width:761px){
+  .sidebar .nav-item{transition:color .15s ease,background-color .15s ease,box-shadow .15s ease}
+  .sidebar .nav-item:not(.active):hover,.sidebar .nav-item:not(.active):focus-visible{color:#fff!important;background:#263449!important;box-shadow:inset 0 0 0 1px #405173}
+  .sidebar .nav-item.active:hover,.sidebar .nav-item.active:focus-visible{color:#fff!important;background:#34466a!important;box-shadow:inset 0 0 0 1px #7087e8}
+}
