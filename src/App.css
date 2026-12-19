@@ -659,3 +659,24 @@
 .cashflow-category-average-button.btn{position:relative;z-index:10;display:inline-block;pointer-events:auto;cursor:pointer;padding:0!important;border:0!important;background:transparent!important}
 
 .cashflow-category-average-footer{margin:0 auto}
+
+@media(min-width:761px){
+  .app-shell{grid-template-columns:72px minmax(0,1fr)}
+  .sidebar{width:72px;padding:.9rem .5rem;overflow-x:hidden;transition:width .18s ease;white-space:nowrap}
+  .sidebar:hover,.sidebar:focus-within{width:250px;box-shadow:.5rem 0 1.5rem rgba(0,0,0,.22)}
+  .sidebar-brand{justify-content:center;gap:.7rem;padding:.25rem 0 2rem;overflow:hidden}
+  .sidebar-brand>span{display:none}
+  .sidebar:hover .sidebar-brand>span,.sidebar:focus-within .sidebar-brand>span{display:inline}
+  .side-nav{gap:.35rem}
+  .sidebar .nav-item{justify-content:center;gap:.75rem;padding:.8rem .65rem;font-size:0;overflow:hidden}
+  .sidebar:hover .nav-item,.sidebar:focus-within .nav-item{justify-content:flex-start;font-size:.95rem}
+  .sidebar .nav-item>span{flex:0 0 1.1rem;width:1.1rem}
+  .sidebar .nav-item.active{background:#2a3852!important}
+  .sidebar-footer{padding:.9rem 0 0;overflow:hidden}
+  .sidebar-email{display:none}
+  .sidebar:hover .sidebar-email,.sidebar:focus-within .sidebar-email{display:block}
+  .sidebar .nav-signout{display:block;width:100%;padding:.35rem .65rem;font-size:0;text-align:left}
+  .sidebar .nav-signout::before{content:'↪';display:inline-block;width:1.1rem;margin-right:.75rem;font-size:1.25rem;line-height:1}
+  .sidebar:hover .nav-signout,.sidebar:focus-within .nav-signout{font-size:.95rem}
+  .sidebar:hover .nav-signout::before,.sidebar:focus-within .nav-signout::before{font-size:1rem}
+}
