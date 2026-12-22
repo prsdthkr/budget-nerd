@@ -381,6 +381,7 @@ export default function App() {
     const response = await supabase.from('account_ledger_items').update({ ledger_date: today }).eq('id', item.id).select('id, account_id, description, category, notes, ledger_date, cashflow_month, cashflow_amount, realized_amount, planned_amount, recurring, source_type, card_id, statement_month, recurrence_id, created_at').single()
     if (response.error) { setNotice({ type: 'error', text: response.error.message }); return false }
     setBankLedger((current) => current.map((entry) => entry.id === item.id ? response.data : entry))
+    setMonth(formatIsoMonth(new Date()))
     setNotice({ type: 'success', text: (item.description || 'Ledger item') + ' moved to today.' })
     return true
   }
